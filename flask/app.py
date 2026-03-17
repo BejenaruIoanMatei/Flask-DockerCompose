@@ -18,3 +18,11 @@ def secrets():
     creds['api_key_v2'] = open("/api_key.txt", "r").read()
     
     return creds, 200
+
+@app.route('/config', methods=['GET'])
+def config():
+    config = dict()
+    config['config_dev'] = open("/config-dev.yaml", "r").read()
+    config['config_dev_v2'] = open("/config-dev-v2.yaml", "r").read()
+    
+    return config, 200
