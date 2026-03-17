@@ -1,0 +1,4 @@
+flask/.venv
+flask/__pycache__
+flask/api_key.txt
+flask/dev.env
